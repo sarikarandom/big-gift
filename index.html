@@ -1,0 +1,1990 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Rakshabandhan Ishanth</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    overflow-y:auto;
+    font-family:"Trebuchet MS",Arial,sans-serif;
+    color:#554454;
+
+    background:
+    radial-gradient(circle at 10% 10%,#fff4bd 0,transparent 30%),
+    radial-gradient(circle at 90% 80%,#f6d3e6 0,transparent 35%),
+    linear-gradient(135deg,#fffaf1,#f9e9f1,#eee7f8);
+}
+
+/* Floating background */
+
+.bg{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:0;
+}
+
+.float{
+    position:absolute;
+    bottom:-50px;
+    font-size:25px;
+    opacity:.45;
+    animation:floating 12s linear infinite;
+}
+
+.float:nth-child(1){left:5%;animation-delay:0s}
+.float:nth-child(2){left:23%;animation-delay:2s}
+.float:nth-child(3){left:45%;animation-delay:5s}
+.float:nth-child(4){left:68%;animation-delay:1s}
+.float:nth-child(5){left:88%;animation-delay:4s}
+
+@keyframes floating{
+    0%{
+        bottom:-50px;
+        transform:translateX(0) rotate(0);
+    }
+    50%{
+        transform:translateX(35px) rotate(180deg);
+    }
+    100%{
+        bottom:110%;
+        transform:translateX(-25px) rotate(360deg);
+    }
+}
+
+/* Music */
+
+.musicBtn{
+    position:fixed;
+    top:14px;
+    right:14px;
+    width:48px;
+    height:48px;
+    border:0;
+    border-radius:50%;
+    background:rgba(255,255,255,.92);
+    box-shadow:0 8px 25px rgba(70,40,70,.18);
+    z-index:9000;
+    font-size:21px;
+    cursor:pointer;
+}
+
+.musicBtn.playing{
+    animation:musicPulse 1.3s infinite;
+}
+
+@keyframes musicPulse{
+    50%{
+        box-shadow:
+        0 0 0 8px rgba(180,100,150,.1),
+        0 8px 25px rgba(70,40,70,.18);
+    }
+}
+
+/* Main */
+
+.wrapper{
+    position:relative;
+    z-index:2;
+    width:100%;
+    max-width:900px;
+    margin:auto;
+    padding:10px;
+}
+
+.card{
+    width:100%;
+    overflow:hidden;
+    border-radius:32px;
+    background:rgba(255,255,255,.76);
+    border:1px solid rgba(100,60,100,.1);
+    box-shadow:0 25px 70px rgba(80,45,80,.15);
+}
+
+/* Top */
+
+.topbar{
+    height:65px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 22px;
+    border-bottom:1px solid rgba(80,50,80,.09);
+    background:rgba(255,255,255,.55);
+}
+
+.topText{
+    font-size:10px;
+    letter-spacing:2px;
+    color:#8b6179;
+    font-weight:bold;
+}
+
+.topIcon{
+    font-size:23px;
+    animation:tinyFloat 2s ease-in-out infinite;
+}
+
+@keyframes tinyFloat{
+    50%{
+        transform:translateY(-5px) rotate(8deg);
+    }
+}
+
+/* Slides */
+
+.slide{
+    min-height:700px;
+    padding:65px 25px 85px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.hidden{
+    display:none !important;
+}
+
+.show{
+    animation:
+    cinematic .85s cubic-bezier(.2,.8,.2,1) both;
+}
+
+@keyframes cinematic{
+    0%{
+        opacity:0;
+        transform:translateY(45px) scale(.94) rotateX(5deg);
+    }
+    60%{
+        opacity:1;
+        transform:translateY(-5px) scale(1.01);
+    }
+    100%{
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+}
+
+/* Text */
+
+.smallTitle{
+    margin-bottom:23px;
+    font-size:11px;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    color:#a16b82;
+}
+
+h1{
+    width:100%;
+    font-family:Georgia,serif;
+    font-weight:500;
+    font-size:clamp(43px,9vw,85px);
+    line-height:1.06;
+    color:#5b3d59;
+    margin-bottom:25px;
+}
+
+h2{
+    width:100%;
+    font-family:Georgia,serif;
+    font-weight:500;
+    font-size:clamp(38px,8vw,68px);
+    line-height:1.07;
+    color:#5b3d59;
+    margin-bottom:25px;
+}
+
+.gold{
+    color:#b2782d;
+}
+
+.pink{
+    color:#a65376;
+}
+
+.description{
+    max-width:620px;
+    font-size:16px;
+    line-height:1.9;
+    color:#695b6b;
+}
+
+/* Flower */
+
+.flower{
+    width:110px;
+    height:110px;
+    margin-bottom:27px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:35px;
+    font-size:56px;
+
+    background:
+    linear-gradient(145deg,#fff1b7,#f1d8e8);
+
+    box-shadow:0 15px 35px rgba(90,50,80,.13);
+
+    animation:gentleFloat 3s ease-in-out infinite;
+}
+
+@keyframes gentleFloat{
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+/* Buttons */
+
+.button{
+    margin-top:34px;
+    padding:15px 28px;
+    border:none;
+    border-radius:50px;
+
+    background:
+    linear-gradient(135deg,#664667,#8a5875);
+
+    color:white;
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:1px;
+    cursor:pointer;
+
+    box-shadow:0 10px 25px rgba(80,40,80,.22);
+
+    transition:.25s;
+}
+
+.button:hover{
+    transform:translateY(-3px) scale(1.02);
+}
+
+.button:active{
+    transform:scale(.97);
+}
+
+/* Message */
+
+.message{
+    width:100%;
+    max-width:650px;
+    padding:30px 24px;
+    border-radius:26px;
+    background:rgba(255,255,255,.7);
+    border:1px solid white;
+    box-shadow:0 12px 35px rgba(80,45,80,.08);
+    font-size:15px;
+    line-height:2;
+    color:#635565;
+}
+
+.message strong{
+    color:#92506e;
+}
+
+.fun{
+    margin-top:25px;
+    padding:9px 16px;
+    border-radius:30px;
+    background:rgba(245,225,178,.65);
+    color:#805d3c;
+    font-size:11px;
+}
+
+/* Pasupu / Kunkuma */
+
+.pooja{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    margin-bottom:27px;
+}
+
+.powder{
+    width:58px;
+    height:58px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    font-size:24px;
+    box-shadow:0 8px 20px rgba(70,35,40,.13);
+}
+
+.yellow{
+    background:#f4ca2f;
+}
+
+.red{
+    background:#d94d59;
+}
+
+/* Rakhi */
+
+.rakhiArea{
+    position:relative;
+    width:100%;
+    max-width:800px;
+    height:380px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-top:12px;
+}
+
+.thread{
+    position:absolute;
+    width:100%;
+    height:11px;
+    border-radius:20px;
+
+    background:
+    repeating-linear-gradient(
+        90deg,
+        #d94f65 0 25px,
+        #e3b434 25px 45px,
+        #a86694 45px 65px
+    );
+}
+
+.rakhi{
+    position:relative;
+    z-index:5;
+
+    width:185px;
+    height:185px;
+
+    border-radius:50%;
+    border:7px solid #dfb738;
+
+    cursor:pointer;
+
+    background:
+    radial-gradient(
+        circle,
+        #fff9dc 0 9%,
+        #e1b52e 10% 25%,
+        #d15b7b 26% 45%,
+        #86527f 46% 65%,
+        #f0d17b 66% 72%,
+        #744366 73%
+    );
+
+    box-shadow:
+    0 15px 40px rgba(75,40,70,.22),
+    0 0 35px rgba(224,179,52,.35);
+
+    animation:rakhiFloat 3s ease-in-out infinite;
+    transition:.3s;
+}
+
+.rakhi::after{
+    content:"✦";
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:76px;
+    color:white;
+    text-shadow:
+    0 0 15px white,
+    0 0 25px #fff;
+}
+
+.rakhi:hover{
+    transform:scale(1.07);
+}
+
+@keyframes rakhiFloat{
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+/* Decorations */
+
+.decor{
+    position:absolute;
+    font-size:46px;
+    opacity:.85;
+    pointer-events:none;
+}
+
+.decor.left{
+    left:4%;
+    top:8%;
+}
+
+.decor.right{
+    right:4%;
+    bottom:8%;
+}
+
+.decor.top{
+    right:9%;
+    top:3%;
+    font-size:30px;
+}
+
+.tapText{
+    margin-top:8px;
+    font-size:11px;
+    letter-spacing:2px;
+    font-weight:bold;
+    color:#936177;
+}
+
+/* Explosion particles */
+
+.particle{
+    position:fixed;
+    left:50%;
+    top:50%;
+    z-index:99999;
+    pointer-events:none;
+    font-size:calc(18px + 18px * var(--size));
+
+    animation:
+    particleBoom
+    1.8s
+    cubic-bezier(.1,.7,.2,1)
+    forwards;
+}
+
+@keyframes particleBoom{
+    0%{
+        opacity:1;
+        transform:
+        translate(-50%,-50%)
+        scale(.2)
+        rotate(0);
+    }
+
+    20%{
+        opacity:1;
+        transform:
+        translate(
+            calc(-50% + var(--x) * .2),
+            calc(-50% + var(--y) * .2)
+        )
+        scale(1.5)
+        rotate(100deg);
+    }
+
+    100%{
+        opacity:0;
+        transform:
+        translate(
+            calc(-50% + var(--x)),
+            calc(-50% + var(--y))
+        )
+        scale(.6)
+        rotate(600deg);
+    }
+}
+
+/* Flash */
+
+.flash{
+    position:fixed;
+    inset:0;
+    z-index:99998;
+    pointer-events:none;
+
+    background:
+    radial-gradient(
+        circle,
+        white 0%,
+        rgba(255,224,105,.75) 20%,
+        rgba(255,180,210,.3) 45%,
+        transparent 72%
+    );
+
+    animation:flashBoom .9s ease-out forwards;
+}
+
+@keyframes flashBoom{
+    0%{opacity:0}
+    15%{opacity:1}
+    100%{opacity:0}
+}
+
+/* Super power */
+
+.powerScreen{
+    position:fixed;
+    inset:0;
+    z-index:100000;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+    pointer-events:none;
+    opacity:0;
+}
+
+.powerScreen.active{
+    animation:powerAnimation 3s ease forwards;
+}
+
+.powerName{
+    font-family:Georgia,serif;
+    font-size:clamp(48px,12vw,100px);
+    color:#5b3c58;
+
+    text-shadow:
+    0 5px 30px rgba(80,40,70,.2);
+}
+
+.powerMessage{
+    margin-top:15px;
+    padding:10px 20px;
+    border-radius:30px;
+    background:rgba(255,255,255,.9);
+    color:#ad7731;
+    font-size:clamp(16px,4vw,26px);
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+@keyframes powerAnimation{
+    0%{
+        opacity:0;
+        transform:scale(.65);
+    }
+
+    18%{
+        opacity:1;
+        transform:scale(1.12);
+    }
+
+    40%{
+        transform:scale(1);
+    }
+
+    75%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:0;
+        transform:scale(1.03);
+    }
+}
+
+/* Final */
+
+.finalEmoji{
+    font-size:78px;
+    margin-bottom:20px;
+    animation:gentleFloat 2.5s ease-in-out infinite;
+}
+
+.signature{
+    margin-top:30px;
+    font-family:cursive;
+    font-size:30px;
+    color:#8b5875;
+}
+
+.voiceButton{
+    display:none;
+    margin-top:22px;
+    border:none;
+    border-radius:30px;
+    padding:11px 18px;
+    background:#ead7ac;
+    color:#61495b;
+    cursor:pointer;
+    font-size:11px;
+}
+
+/* Mobile */
+
+@media(max-width:600px){
+
+    body{
+        overflow-x:hidden;
+        overflow-y:auto;
+    }
+
+    .wrapper{
+        padding:6px;
+    }
+
+    .card{
+        border-radius:25px;
+    }
+
+    .topbar{
+        height:57px;
+        padding:0 15px;
+    }
+
+    .topText{
+        font-size:8px;
+        letter-spacing:1.4px;
+    }
+
+    .slide{
+        min-height:720px;
+        height:auto;
+        padding:52px 14px 75px;
+    }
+
+    h1{
+        font-size:clamp(40px,11.5vw,57px);
+        line-height:1.07;
+    }
+
+    h2{
+        font-size:clamp(36px,10vw,53px);
+        line-height:1.08;
+    }
+
+    .description{
+        font-size:14px;
+        line-height:1.9;
+    }
+
+    .message{
+        padding:24px 16px;
+        font-size:14px;
+        line-height:1.9;
+    }
+
+    .flower{
+        width:90px;
+        height:90px;
+        font-size:45px;
+        border-radius:28px;
+    }
+
+    .rakhiArea{
+        height:310px;
+    }
+
+    .rakhi{
+        width:145px;
+        height:145px;
+        border-width:6px;
+    }
+
+    .rakhi::after{
+        font-size:58px;
+    }
+
+    .thread{
+        height:9px;
+    }
+
+    .decor{
+        font-size:30px;
+    }
+
+    .decor.top{
+        font-size:22px;
+    }
+
+    .powder{
+        width:50px;
+        height:50px;
+        font-size:20px;
+    }
+
+    .musicBtn{
+        width:42px;
+        height:42px;
+        top:9px;
+        right:9px;
+        font-size:18px;
+    }
+
+    .powerName{
+        font-size:52px;
+    }
+
+    .powerMessage{
+        font-size:15px;
+    }
+
+    .signature{
+        font-size:25px;
+    }
+}
+
+@media(max-width:380px){
+
+    .slide{
+        padding-left:11px;
+        padding-right:11px;
+    }
+
+    h1{
+        font-size:37px;
+    }
+
+    h2{
+        font-size:34px;
+    }
+
+    .description{
+        font-size:13px;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+<!-- Background decorations -->
+
+<div class="bg">
+    <div class="float">🌸</div>
+    <div class="float">✨</div>
+    <div class="float">🌼</div>
+    <div class="float">💫</div>
+    <div class="float">🌸</div>
+</div>
+
+
+<!-- Music button -->
+
+<button
+    class="musicBtn"
+    id="musicBtn"
+    onclick="toggleMusic()">
+    🔇
+</button>
+
+
+<!-- Super power overlay -->
+
+<div
+    class="powerScreen"
+    id="powerScreen">
+
+    <div class="powerName">
+        ISHANTH
+    </div>
+
+    <div class="powerMessage">
+        ⚡ SUPER POWER UNLOCKED ⚡
+    </div>
+
+</div>
+
+
+<div class="wrapper">
+
+<div class="card">
+
+
+<!-- =========================
+     SLIDE 1
+========================= -->
+
+<section
+    class="slide"
+    id="slide1">
+
+    <div class="flower">
+        🌷
+    </div>
+
+    <div class="smallTitle">
+        A little surprise for you
+    </div>
+
+    <h1>
+        Happy
+        <br>
+        <span class="gold">
+            Rakshabandhan
+        </span>
+    </h1>
+
+    <p class="description">
+
+        Hey Ishanth! 😊
+
+        <br><br>
+
+        I made a small surprise
+        specially for you.
+
+        <br>
+
+        Just open it...
+
+        <br>
+
+        There are a few surprises
+        waiting inside. ✨
+
+    </p>
+
+    <button
+        class="button"
+        onclick="startExperience()">
+
+        OPEN THE SURPRISE ❤️
+
+    </button>
+
+</section>
+
+
+<!-- =========================
+     SLIDE 2
+========================= -->
+
+<section
+    class="slide hidden"
+    id="slide2">
+
+    <div class="pooja">
+
+        <div class="powder yellow">
+            🟡
+        </div>
+
+        <div class="powder red">
+            🔴
+        </div>
+
+    </div>
+
+    <div class="smallTitle">
+        A little message
+    </div>
+
+    <h2>
+        Hey
+        <span class="pink">
+            Ishanth
+        </span>
+    </h2>
+
+    <div class="message">
+
+        Always keep smiling. 😊
+
+        <br>
+
+        Study well and do your best.
+
+        <br>
+
+        Do what you really want.
+
+        <br>
+
+        Keep learning new things.
+
+        <br>
+
+        Believe in yourself.
+
+        <br>
+
+        And don't give up
+        when something gets difficult.
+
+        <br><br>
+
+        <strong>
+            You can do great things. ✨
+        </strong>
+
+    </div>
+
+    <div class="fun">
+        Okay... enough serious talk 😄
+    </div>
+
+    <button
+        class="button"
+        onclick="showSlide(3)">
+
+        NEXT SURPRISE ✨
+
+    </button>
+
+</section>
+
+
+<!-- =========================
+     SLIDE 3
+========================= -->
+
+<section
+    class="slide hidden"
+    id="slide3">
+
+    <div class="smallTitle">
+        Something special
+    </div>
+
+    <h2>
+
+        Your
+
+        <br>
+
+        <span class="gold">
+            Rakhi
+        </span>
+
+        is here
+
+    </h2>
+
+    <p class="description">
+
+        This Rakhi looks normal...
+
+        <br>
+
+        But maybe it has
+        a little secret. 👀
+
+        <br><br>
+
+        Tap it and see.
+
+    </p>
+
+
+    <div class="rakhiArea">
+
+        <div class="decor left">
+            🌸
+        </div>
+
+        <div class="decor right">
+            🌼
+        </div>
+
+        <div class="decor top">
+            ✨
+        </div>
+
+        <div class="thread"></div>
+
+        <div
+            class="rakhi"
+            id="rakhi"
+            onclick="rakhiExplosion()">
+        </div>
+
+    </div>
+
+
+    <div
+        class="tapText"
+        id="tapText">
+
+        TAP THE RAKHI ✨
+
+    </div>
+
+
+    <button
+        class="button hidden"
+        id="continueButton"
+        onclick="showSlide(4)">
+
+        ONE LAST THING ❤️
+
+    </button>
+
+</section>
+
+
+<!-- =========================
+     FINAL SLIDE
+========================= -->
+
+<section
+    class="slide hidden"
+    id="slide4">
+
+    <div class="finalEmoji">
+        🎀
+    </div>
+
+    <div class="smallTitle">
+        One last message
+    </div>
+
+    <h1>
+
+        Happy
+
+        <br>
+
+        <span class="gold">
+            Rakshabandhan
+        </span>
+
+        <br>
+
+        <span class="pink">
+            Ishanth ❤️
+        </span>
+
+    </h1>
+
+    <div class="message">
+
+        I hope you always stay happy.
+
+        <br>
+
+        Study well.
+
+        <br>
+
+        Keep doing your best.
+
+        <br>
+
+        Follow your dreams.
+
+        <br>
+
+        Keep smiling and enjoy life.
+
+        <br><br>
+
+        <strong>
+            Happy Rakshabandhan, Ishanth! ❤️
+        </strong>
+
+    </div>
+
+    <div class="signature">
+        Your Sarika Akka ❤️
+    </div>
+
+    <button
+        class="voiceButton"
+        id="voiceButton"
+        onclick="speakMessage()">
+
+        🔊 Hear the message
+
+    </button>
+
+</section>
+
+
+</div>
+</div>
+
+
+<script>
+
+/* ==========================================
+   BACKGROUND MUSIC
+========================================== */
+
+let audioCtx = null;
+let master = null;
+let musicPlaying = false;
+let musicStarted = false;
+
+let musicTimer = null;
+let chordTimer = null;
+
+let melodyIndex = 0;
+let chordIndex = 0;
+
+
+const melody = [
+    261.63,
+    329.63,
+    392.00,
+    329.63,
+    293.66,
+    349.23,
+    440.00,
+    349.23,
+    261.63,
+    329.63,
+    392.00,
+    523.25,
+    440.00,
+    392.00,
+    329.63,
+    293.66
+];
+
+
+const chords = [
+    [130.81,164.81,196.00],
+    [146.83,174.61,220.00],
+    [174.61,220.00,261.63],
+    [196.00,246.94,293.66]
+];
+
+
+function createAudio(){
+
+    if(musicStarted){
+        return;
+    }
+
+    const AudioContext =
+        window.AudioContext ||
+        window.webkitAudioContext;
+
+    if(!AudioContext){
+        return;
+    }
+
+    audioCtx =
+        new AudioContext();
+
+    master =
+        audioCtx.createGain();
+
+    master.gain.value =
+        0.07;
+
+    master.connect(
+        audioCtx.destination
+    );
+
+    musicStarted = true;
+    musicPlaying = true;
+
+    playMelody();
+    playChord();
+
+    musicTimer =
+        setInterval(
+            playMelody,
+            650
+        );
+
+    chordTimer =
+        setInterval(
+            playChord,
+            2600
+        );
+
+    updateMusicButton();
+}
+
+
+function playMelody(){
+
+    if(!audioCtx || !master){
+        return;
+    }
+
+    if(audioCtx.state === "suspended"){
+        audioCtx.resume();
+    }
+
+    const note =
+        melody[melodyIndex];
+
+    melodyIndex =
+        (melodyIndex + 1)
+        % melody.length;
+
+    const now =
+        audioCtx.currentTime;
+
+    const osc =
+        audioCtx.createOscillator();
+
+    const gain =
+        audioCtx.createGain();
+
+    osc.type =
+        "triangle";
+
+    osc.frequency.value =
+        note;
+
+    gain.gain.setValueAtTime(
+        0,
+        now
+    );
+
+    gain.gain.linearRampToValueAtTime(
+        0.18,
+        now + .04
+    );
+
+    gain.gain.exponentialRampToValueAtTime(
+        0.001,
+        now + .62
+    );
+
+    osc.connect(gain);
+    gain.connect(master);
+
+    osc.start(now);
+    osc.stop(now + .65);
+}
+
+
+function playChord(){
+
+    if(!audioCtx || !master){
+        return;
+    }
+
+    const chord =
+        chords[chordIndex];
+
+    chordIndex =
+        (chordIndex + 1)
+        % chords.length;
+
+    const now =
+        audioCtx.currentTime;
+
+    chord.forEach(
+        function(note){
+
+            const osc =
+                audioCtx.createOscillator();
+
+            const gain =
+                audioCtx.createGain();
+
+            osc.type =
+                "sine";
+
+            osc.frequency.value =
+                note;
+
+            gain.gain.setValueAtTime(
+                0,
+                now
+            );
+
+            gain.gain.linearRampToValueAtTime(
+                .04,
+                now + .7
+            );
+
+            gain.gain.linearRampToValueAtTime(
+                .001,
+                now + 2.5
+            );
+
+            osc.connect(gain);
+            gain.connect(master);
+
+            osc.start(now);
+            osc.stop(now + 2.6);
+        }
+    );
+}
+
+
+/* ==========================================
+   MUSIC BUTTON
+========================================== */
+
+function toggleMusic(){
+
+    if(!musicStarted){
+
+        createAudio();
+
+        return;
+    }
+
+    if(musicPlaying){
+
+        audioCtx.suspend();
+
+        musicPlaying = false;
+
+    }else{
+
+        audioCtx.resume();
+
+        musicPlaying = true;
+    }
+
+    updateMusicButton();
+}
+
+
+function updateMusicButton(){
+
+    const btn =
+        document.getElementById(
+            "musicBtn"
+        );
+
+    if(musicPlaying){
+
+        btn.innerHTML =
+            "🎵";
+
+        btn.classList.add(
+            "playing"
+        );
+
+    }else{
+
+        btn.innerHTML =
+            "🔇";
+
+        btn.classList.remove(
+            "playing"
+        );
+    }
+}
+
+
+/* ==========================================
+   START
+========================================== */
+
+function startExperience(){
+
+    createAudio();
+
+    showSlide(2);
+}
+
+
+/* ==========================================
+   SLIDES
+========================================== */
+
+function showSlide(number){
+
+    const slides =
+        document.querySelectorAll(
+            ".slide"
+        );
+
+    slides.forEach(
+        function(slide){
+
+            slide.classList.add(
+                "hidden"
+            );
+
+            slide.classList.remove(
+                "show"
+            );
+        }
+    );
+
+    const selected =
+        document.getElementById(
+            "slide" + number
+        );
+
+    selected.classList.remove(
+        "hidden"
+    );
+
+    void selected.offsetWidth;
+
+    selected.classList.add(
+        "show"
+    );
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+
+    if(number === 4){
+
+        lowerMusic();
+
+        setTimeout(
+            function(){
+
+                speakMessage();
+
+            },
+            1000
+        );
+    }
+}
+
+
+/* ==========================================
+   LOWER MUSIC FOR VOICE
+========================================== */
+
+function lowerMusic(){
+
+    if(!master || !audioCtx){
+        return;
+    }
+
+    const now =
+        audioCtx.currentTime;
+
+    master.gain.cancelScheduledValues(
+        now
+    );
+
+    master.gain.linearRampToValueAtTime(
+        .012,
+        now + 1
+    );
+}
+
+
+/* ==========================================
+   RAKHI EXPLOSION
+========================================== */
+
+function rakhiExplosion(){
+
+    const rakhi =
+        document.getElementById(
+            "rakhi"
+        );
+
+    if(
+        rakhi.dataset.exploded ===
+        "yes"
+    ){
+        return;
+    }
+
+    rakhi.dataset.exploded =
+        "yes";
+
+
+    /* Flash */
+
+    const flash =
+        document.createElement(
+            "div"
+        );
+
+    flash.className =
+        "flash";
+
+    document.body.appendChild(
+        flash
+    );
+
+    setTimeout(
+        function(){
+            flash.remove();
+        },
+        900
+    );
+
+
+    /* Funny sound */
+
+    playExplosionSound();
+
+
+    /* Explosion particles */
+
+    const symbols = [
+        "✨",
+        "🌸",
+        "🌼",
+        "⭐",
+        "💫",
+        "🎀",
+        "❤️",
+        "⚡",
+        "🟡",
+        "🔴",
+        "🎉",
+        "😂"
+    ];
+
+
+    for(
+        let i=0;
+        i<140;
+        i++
+    ){
+
+        const particle =
+            document.createElement(
+                "div"
+            );
+
+        particle.className =
+            "particle";
+
+        particle.innerHTML =
+            symbols[
+                Math.floor(
+                    Math.random()
+                    * symbols.length
+                )
+            ];
+
+        const angle =
+            Math.random()
+            * Math.PI * 2;
+
+        const distance =
+            160 +
+            Math.random() * 500;
+
+        particle.style.setProperty(
+            "--x",
+            Math.cos(angle)
+            * distance
+            + "px"
+        );
+
+        particle.style.setProperty(
+            "--y",
+            Math.sin(angle)
+            * distance
+            + "px"
+        );
+
+        particle.style.setProperty(
+            "--size",
+            Math.random()
+        );
+
+        document.body.appendChild(
+            particle
+        );
+
+        setTimeout(
+            function(){
+                particle.remove();
+            },
+            1900
+        );
+    }
+
+
+    /* Super power screen */
+
+    setTimeout(
+        function(){
+
+            const power =
+                document.getElementById(
+                    "powerScreen"
+                );
+
+            power.classList.add(
+                "active"
+            );
+
+            setTimeout(
+                function(){
+
+                    power.classList.remove(
+                        "active"
+                    );
+
+                },
+                3000
+            );
+
+        },
+        200
+    );
+
+
+    /* Change message */
+
+    setTimeout(
+        function(){
+
+            const tap =
+                document.getElementById(
+                    "tapText"
+                );
+
+            tap.innerHTML =
+                "⚡ SUPER POWER UNLOCKED! 😂⚡";
+
+            tap.style.color =
+                "#ad7731";
+
+
+            document
+            .getElementById(
+                "continueButton"
+            )
+            .classList.remove(
+                "hidden"
+            );
+
+        },
+        1500
+    );
+}
+
+
+/* ==========================================
+   FUNNY RAKHI SOUND
+   POP → BOING → TADAAA → DING
+========================================== */
+
+function playExplosionSound(){
+
+    if(!audioCtx){
+        createAudio();
+    }
+
+    if(!audioCtx){
+        return;
+    }
+
+    audioCtx.resume();
+
+    const now =
+        audioCtx.currentTime;
+
+
+    /* 1. POP 💥 */
+
+    const pop =
+        audioCtx.createOscillator();
+
+    const popGain =
+        audioCtx.createGain();
+
+    pop.type =
+        "sine";
+
+    pop.frequency.setValueAtTime(
+        180,
+        now
+    );
+
+    pop.frequency.exponentialRampToValueAtTime(
+        70,
+        now + .18
+    );
+
+    popGain.gain.setValueAtTime(
+        .01,
+        now
+    );
+
+    popGain.gain.exponentialRampToValueAtTime(
+        .8,
+        now + .025
+    );
+
+    popGain.gain.exponentialRampToValueAtTime(
+        .001,
+        now + .25
+    );
+
+    pop.connect(popGain);
+    popGain.connect(
+        audioCtx.destination
+    );
+
+    pop.start(now);
+    pop.stop(now + .3);
+
+
+    /* 2. BOING 😂 */
+
+    const boing =
+        audioCtx.createOscillator();
+
+    const boingGain =
+        audioCtx.createGain();
+
+    boing.type =
+        "triangle";
+
+    boing.frequency.setValueAtTime(
+        260,
+        now + .12
+    );
+
+    boing.frequency.exponentialRampToValueAtTime(
+        90,
+        now + .65
+    );
+
+    boingGain.gain.setValueAtTime(
+        0,
+        now + .12
+    );
+
+    boingGain.gain.linearRampToValueAtTime(
+        .45,
+        now + .16
+    );
+
+    boingGain.gain.exponentialRampToValueAtTime(
+        .001,
+        now + .7
+    );
+
+    boing.connect(boingGain);
+    boingGain.connect(
+        audioCtx.destination
+    );
+
+    boing.start(now + .12);
+    boing.stop(now + .75);
+
+
+    /* 3. TADAAA ✨ */
+
+    const notes = [
+        392.00,
+        523.25,
+        659.25,
+        783.99
+    ];
+
+    notes.forEach(
+        function(freq,index){
+
+            const note =
+                audioCtx.createOscillator();
+
+            const noteGain =
+                audioCtx.createGain();
+
+            const start =
+                now + .42 +
+                index * .09;
+
+            note.type =
+                "triangle";
+
+            note.frequency.value =
+                freq;
+
+            noteGain.gain.setValueAtTime(
+                0,
+                start
+            );
+
+            noteGain.gain.linearRampToValueAtTime(
+                .3,
+                start + .025
+            );
+
+            noteGain.gain.exponentialRampToValueAtTime(
+                .001,
+                start + .38
+            );
+
+            note.connect(noteGain);
+            noteGain.connect(
+                audioCtx.destination
+            );
+
+            note.start(start);
+            note.stop(start + .42);
+        }
+    );
+
+
+    /* 4. FINAL FUNNY DING 🔔 */
+
+    const bell =
+        audioCtx.createOscillator();
+
+    const bellGain =
+        audioCtx.createGain();
+
+    bell.type =
+        "sine";
+
+    bell.frequency.value =
+        1046.50;
+
+    bellGain.gain.setValueAtTime(
+        .28,
+        now + .85
+    );
+
+    bellGain.gain.exponentialRampToValueAtTime(
+        .001,
+        now + 1.5
+    );
+
+    bell.connect(bellGain);
+
+    bellGain.connect(
+        audioCtx.destination
+    );
+
+    bell.start(now + .85);
+    bell.stop(now + 1.55);
+}
+
+
+/* ==========================================
+   FINAL VOICE
+========================================== */
+
+function speakMessage(){
+
+    if(
+        !("speechSynthesis" in window)
+    ){
+        return;
+    }
+
+    window.speechSynthesis.cancel();
+
+    const message =
+        "Happy Rakshabandhan, Ishanth. " +
+        "I hope you always stay happy. " +
+        "Study well and do your best. " +
+        "Do what you really want. " +
+        "Keep learning new things. " +
+        "Believe in yourself. " +
+        "Keep smiling and enjoy life. " +
+        "Happy Rakshabandhan, Ishanth. " +
+        "From your Sarika Akka.";
+
+    const speech =
+        new SpeechSynthesisUtterance(
+            message
+        );
+
+    speech.lang =
+        "en-IN";
+
+    speech.rate =
+        0.86;
+
+    speech.pitch =
+        1.12;
+
+    speech.volume =
+        1;
+
+
+    const voices =
+        window.speechSynthesis
+        .getVoices();
+
+
+    const femaleVoice =
+        voices.find(
+            function(voice){
+
+                const name =
+                    voice.name.toLowerCase();
+
+                return(
+                    voice.lang
+                    .toLowerCase()
+                    .startsWith("en")
+                    &&
+                    (
+                        name.includes("female") ||
+                        name.includes("zira") ||
+                        name.includes("samantha") ||
+                        name.includes("karen") ||
+                        name.includes("susan")
+                    )
+                );
+            }
+        );
+
+
+    if(femaleVoice){
+        speech.voice =
+            femaleVoice;
+    }
+
+
+    window.speechSynthesis.speak(
+        speech
+    );
+
+
+    setTimeout(
+        function(){
+
+            if(
+                !window.speechSynthesis.speaking
+                &&
+                !window.speechSynthesis.pending
+            ){
+
+                document
+                .getElementById(
+                    "voiceButton"
+                )
+                .style.display =
+                "inline-block";
+            }
+
+        },
+        1800
+    );
+}
+
+
+/* Load available voices */
+
+if(
+    "speechSynthesis" in window
+){
+
+    window.speechSynthesis
+    .onvoiceschanged =
+    function(){
+
+        window.speechSynthesis
+        .getVoices();
+
+    };
+}
+
+</script>
+
+</body>
+</html>
